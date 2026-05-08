@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: avi-apk
+    env: static
+    staticPublishPath: .
+    headers:
+      - path: /avipredictor.apk
+        name: Content-Type
+        value: application/vnd.android.package-archive
+      - path: /avipredictor.apk
+        name: Content-Disposition
+        value: attachment; filename="AviatorPredictor.apk"
